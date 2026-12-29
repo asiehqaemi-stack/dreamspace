@@ -1,0 +1,177 @@
+<!doctype html>
+<html>
+
+<head>
+<meta charset="utf-8">
+<meta name="description" value="This is my description">
+<title>ART </title>
+<link href="css/style.css" rel="stylesheet" type="text/css">
+
+<script>
+alert("Welcome to *DREAMSPACE* website, this page is about type of art style. ");
+</script>
+
+<script>
+
+var understand = prompt("Do you understand about this website?", "Yes or No");
+
+if (!understand) {
+  alert("You cancelled or left the answer empty.");
+} 
+else {  understand = understand.trim().toLowerCase();
+  if (understand === "yes") {    alert("Great. Please continue.");  }
+ else if (understand === "no") {    alert("Thanks for letting me know.");  } 
+else {
+    alert("Sorry, I didn't understand your answer.");
+  }
+}
+
+</script>
+
+
+</head>
+
+<body>
+
+<div id="container">
+
+<div id="header"> 
+<h1>WHAT IS ART ?</h1>
+</div>
+
+<div id="sidebar"> 
+<img src="images/art.webp" width="900" height="500" style="float:center;">
+ </div>
+
+<div id="nav"> 
+<ul>
+<li> <a href="homepage.html" title="Homepage"> HOMEPAGE </a> </li>
+<li> <a href="famous artists.html" title="famous artists"> ARTISTS  </a> </li>
+<li> <a href="art.html" title="art"> ART </a> </li>
+</ul>
+</div>
+
+
+<div id="content"> 
+
+<h1>Art</h1>
+<p>Art is commonly defined as a visual object or experience consciously created through skill or imagination. It can also be understood as something that stimulates thoughts, emotions, beliefs, or ideas through the senses. Many sources emphasize that there is no single agreed definition, because art varies across cultures and historical periods.</p>
+
+<hr>
+<hr>
+
+<h1>Type of art</h1>
+
+<h2> [[ visual arts ]] </h2>
+<p>Painting _ uses mediums like oil, acrylic, or watercolor to create images on surfaces. </p>
+<img src="images/paint.webp" width="350" height="330"> 
+<img src="images/paint1.png" width="360" height="330">
+
+<p> Sculpture _ three‑dimensional art using materials such as stone, metal, clay, or wood. </p>
+<img src="images/sculpture.jpg" width="410" height="330">
+
+<p> Photography — captures images using cameras, now often digital. </p>
+<img src="images/photography.jpg" width="410" height="330">
+
+<p>Printmaking — techniques like etching, lithography, or screen printing to produce multiples. </p>
+<img src="images/print.webp" width="410" height="330">
+
+<p>Ceramics — clay-based works ranging from pottery to sculptural forms. </p>
+<img src="images/ceramic.webp" width="410" height="330">
+
+<p>Architecture — functional and aesthetic design of buildings and structures. </p>
+<img src="images/Architecture.webp" width="410" height="330">
+
+<hr>
+
+<h2> [[ Digital & Media arts ]] </h2>
+
+<p> Digital Illustration _ Created art photo or paint with digital using software like Procreate or Photoshop. </p>
+<img src="images/Digital Illustration 2.jpg" width="410" height="330"> <img src="images/Digital Illustration.webp" width="450" height="340"> 
+
+
+<p> Animation — 2D, 3D, or stop-motion storytelling through moving images. </p>
+<img src="images/Animation.jpg" width="455" height="340"> <img src="images/Animation 2.png" width="410" height="330"> 
+
+
+
+<p>Website designer — A professional who plans, creates, and shapes the visual layout, style, and user experience of a website.</p>
+<img src="images/website.jpg" width="410" height="330">
+
+
+
+<p> Film editor — A film editor shapes the final story by selecting, arranging, and refining footage to create a coherent, emotionally effective film.</p>
+<img src="images/editor.jpg" width="410" height="330"> <img src="images/editor 2.jpg" width="410" height="330">
+
+<hr>
+
+
+<h2> [[ Decorative art ]] </h2>
+<p> Fashion Design — The art and process of creating clothing and accessories, blending creativity, technical skill, and an understanding of culture, materials, and consumer needs. </p>
+<img src="images/fashion.jpg" width="450" height="330"> 
+
+
+
+<p> Textile art _ Creat using fibres, fabrics, or textile techniques such as weaving, embroidery, knitting, dyeing, or quilting, often blending functional materials with expressive, aesthetic intent. </p>
+<img src="images/textile.webp" width="450" height="330">
+
+
+
+<p> Jewelry & Metalwork — captures images using cameras, now often digital. </p>
+<img src="images/Jewelry & Metalwork.webp" width="410" height="330"> <img src="images/Jewelry & Metalwork 2.jpg" width="410" height="330">
+
+
+
+<p>Industrial Design — The professional practice of creating and developing products that are both functional and visually appealing, blending engineering, user experience, and aesthetics into objects used in everyday life.</p>
+<img src="images/Industrial Design.jpg" width="450" height="330">
+
+<hr>
+</div>
+
+
+
+
+<div id="footer"> 
+<p> what is name of your favorite part of art ?<p>
+<input id="name">
+<button type="button" onclick="(getElementById('display2').innerHTML=' your favorite option is ' +getElementById('name').value)"> submit</button>
+
+<p id="display2"></p>
+
+
+
+<h2> choose your favorite art type</h2>
+<p>which type of ART do you like?</p>
+    
+<select id="type">
+<option value="digital">Digital & Media arts</option>
+<option value="visual">visual arts</option>
+<option value="decorative">Decorative art</option>
+
+</select>
+
+<button id="btn">Submit</button>
+
+<script>
+document.getElementById('btn').addEventListener('click', function() {alert('oh wow! Good luck');});
+</script>
+
+<hr>
+<hr>
+
+
+<div id="footer"> 
+<p> If do you like see our another websites just clicke on the links.</p> 
+<p><a href="../Project-JavaScript-FirstLook/homepage.html"> FIRST LOOK</a></p>
+<p><a href="../Project_rout_Mybrary/homepage.html"> MYBRARY</a></p>
+<p><a href="../Project_javascript_gamebox/homepage.html">GAMEBOX</a></p>
+
+<p> Also if you like see similar source, please click the button</p>
+<button class="myButton" onclick="window.location.href='https://www.studiobinder.com/blog/types-of-art-styles-list/';">Visit Site
+</button>
+
+ </div>
+
+
+</body>
+</html>

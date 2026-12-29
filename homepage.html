@@ -1,0 +1,142 @@
+<!doctype html>
+<html>
+
+<head>
+<meta charset="utf-8">
+<meta name="description" value="This is my description">
+<title> homepage </title>
+<link href="css/style.css" rel="stylesheet" type="text/css">
+
+<script>
+alert("Welcome to *DREAMSPACE* website, this is Homepage");
+</script>
+</head>
+
+
+
+
+<body>
+
+<div id="container">
+
+<div id="header"> 
+<h1>DREAMSPACE</h1>
+</div>
+
+<div id="sidebar"> 
+<img src="images/homepage.jpg" width="900" height="500" style="float:center;">
+ </div>
+
+<div id="nav"> 
+<ul>
+<li> <a href="homepage.html" title="Homepage"> HOMEPAGE </a> </li>
+<li> <a href="famous artists.html" title="famous artists"> ARTISTS  </a> </li>
+<li> <a href="art.html" title="art"> ART </a> </li>
+</ul>
+</div>
+
+
+
+<div id="content"> 
+
+<h2>DREAMSPACE</h2>
+<p>This site is your gateway to understanding the artists, techniques, and styles that define visual culture. From painting and sculpture to digital art and mixed media, we bring clarity to the creative world through curated content, artist features, and accessible explanations of art types.</p>
+
+</div>
+
+
+<div id="footer"> 
+<p> If do you like see our another websites just clicke on the links.</p> 
+<p><a href="../Project-JavaScript-FirstLook/homepage.html"> FIRST LOOK</a></p>
+<p><a href="../Project_rout_Mybrary/homepage.html"> MYBRARY</a></p>
+<p><a href="../Project_javascript_gamebox/homepage.html">GAMEBOX</a></p>
+
+<hr>
+
+<h2> Please fill the boxes ! </h2>
+
+<script>
+function respondAge()
+{
+
+var age = document.getElementById("agebox").value;
+var output = document.getElementById("outputText");
+
+
+	if (age >= 13) {
+	output.innerHTML ="hi";
+	}
+	
+	else if (age < 13) {
+	output.innerHTML ="you must be 13 bor over to use this service.";
+	}
+	else {
+	output.innerHTML ="Sorry I dont' understand your answer";
+	}
+	
+}
+</script>
+
+
+<h1> Age </h1>
+	<p> Enter you age </p>
+	<input id = "agebox">
+<button type = "button" onClick="respondAge()">Enter</button>
+	<p style="color:black" id="outputText"></p>
+
+
+
+<hr>
+
+
+
+<script>
+function checkEmail(){
+
+
+var emailAddress=myForm.emailBox.value;
+var addressLength= emailAddress.length;
+var countAts= 0;
+var loopNo= 0;
+var character
+       
+while (loopNo < addressLength) {
+
+character= emailAddress.charAt(loopNo);
+
+if (character == "@") {
+countAts ++;
+}
+
+loopNo = loopNo + 1;
+}
+
+if (countAts != 1) {
+myForm.emailBox.value="Please check your email";
+myForm.emailBox.focus();
+}
+else{
+myForm.emailBox.value ="Your email has one '@' symbol";
+}
+}
+</script>
+
+<h1> Email</h1>
+<form name="myForm">
+<p>Enter your email.</p>
+
+<input id="emailBox"> 
+<button type="button" onclick="checkEmail()"> check </button>
+</form>
+
+
+
+
+
+
+
+ </div>
+
+
+</body>
+</html>
